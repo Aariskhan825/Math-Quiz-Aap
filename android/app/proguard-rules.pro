@@ -1,0 +1,1 @@
+-keep class com.mathquiz.rewards.data.model.** { *; }
